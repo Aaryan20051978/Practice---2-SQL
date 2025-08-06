@@ -38,4 +38,3 @@ WHERE dept_id IN (
     HAVING COUNT(course_id) > 2
 );
 SELECT * FROM Courses;   
- bhai ye practice 2 h dbms ise aaj submit kardo aaj last date  h phir portal ni khulega
